@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "934001381595",
+    "project_id": "techguru-9920a",
+    "storage_bucket": "techguru-9920a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:934001381595:android:8cbc937ce406cf2efdfcfe",
+        "android_client_info": {
+          "package_name": "com.mit.harsh"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "934001381595-e3477c9fg14nkoc3pfmai869glimm2l9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mit.harsh",
+            "certificate_hash": "527b8fb25fe58dc90995eecb3ed8b5b5471a1a39"
+          }
+        },
+        {
+          "client_id": "934001381595-5uh13l8fbcc1ge2tl1gr07mo2qia4vh1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2kxw1o4ONL6DZ_17TDi3S4OVhQx19GeM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "934001381595-5uh13l8fbcc1ge2tl1gr07mo2qia4vh1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

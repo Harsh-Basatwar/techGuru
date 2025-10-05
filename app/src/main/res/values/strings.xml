@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">techGuru</string>
+    <string name="app_title">Career Guide AI Assistant</string>
+    <string name="query_hint">What is your query?</string>
+    <string name="ask_button">Ask AI</string>
+    <string name="ai_response">AI Response will appear here...</string>
+    <string name="default_web_client_id">934001381595-5uh13l8fbcc1ge2tl1gr07mo2qia4vh1.apps.googleusercontent.com</string>
+
+</resources>
